@@ -53,6 +53,10 @@ Both files are stored in the app's iOS Documents directory. When using LiveConta
 
 The log is useful for collecting text that appears only after opening particular screens, menus, dialogs, or tools. Browse the app and exercise its UI to collect more strings.
 
+## Examples
+
+A ready-to-use English translation dictionary and installation guide are available in [`examples/`](examples/README.md). Copy `examples/translations.tsv` into the Node Motion app's Documents directory as described in that guide.
+
 ## Building
 
 This repository includes a GitHub Actions workflow at `.github/workflows/build.yml`.
