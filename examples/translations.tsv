@@ -1,0 +1,704 @@
+# Node Motion English translation dictionary
+# UTF-8 TSV. Each row is: exact source string<TAB>English translation
+# Source strings are copied from nodemotion_strings.txt. Preserve source text exactly.
+中	Chinese
+项目	Projects
+模版	Templates
+教学	Tutorials
+创建新项目​	Create New Project
+标签	Tags
+复制	Copy
+删除	Delete
+暂无项目​	No Projects Yet
+新​	New
+我的项目​	My Projects
+搜索标题、简介或作者	Search titles, descriptions, or authors
+按时间	Sort by Time
+加载更多	Load More
+暂时还没有推荐的模版​	No recommended templates yet
+加载中…​	Loading…
+模版​	Templates
+网络连接失败，请检查网络后重试​	Network connection failed. Check your connection and try again.
+搜索标题、简介、作者或标签	Search titles, descriptions, authors, or tags
+我要投稿	Submit
+还没有教学视频​	No tutorial videos yet
+教学​	Tutorials
+Composition 设置	Composition Settings
+项目设置	Project Settings
+运动模糊	Motion Blur
+UI设置	UI Settings
+高级设置	Advanced Settings
+设置​	Settings
+分辨率​	Resolution
+时长​	Duration
+宽​	Width
+高​	Height
+帧率​	Frame Rate
+背景​	Background
+启用运动模糊​	Enable Motion Blur
+快门角度​	Shutter Angle
+快门相位​	Shutter Phase
+每帧采样数​	Samples Per Frame
+自适应采样上限​	Adaptive Sampling Limit
+主题​	Theme
+UI 大小​	UI Scale
+显示触控点​	Show Touch Indicators
+锁定屏幕旋转​	Lock Screen Orientation
+版本​	Version
+合成磁盘缓存上限​	Composition Disk Cache Limit
+合成磁盘缓存​	Composition Disk Cache
+语言​	Language
+隐私政策​	Privacy Policy
+用户条款​	Terms of Service
+App备案号​	App Registration Number
+蜀ICP备2020033063号-5A​	Sichuan ICP Registration No. 2020033063-5A
+调试模式​	Debug Mode
+渲染线程数​	Render Threads
+空闲时渲染​	Render While Idle
+深色​	Dark
+深色	Dark
+浅色	Light
+登录后可将项目备份到云端，并通过简码或二维码分享​	Sign in to back up projects to the cloud and share them using a code or QR code.
+登录	Sign In
+注册	Sign Up
+关于	About
+我的​	Me
+搜索	Search
+全部​	All
+中文​	Chinese
+自定义​	Custom
+新建项目	New Project
+导入项目	Import Project
+导入 .aep	Import .aep
+导入 .nmp 文件	Import .nmp File
+简码与二维码	Code and QR Code
+导入项目​	Import Project
+取消	Cancel
+确定	Confirm
+.aep 文件	.aep File
+.zip 压缩包	.zip Archive
+导入 .aep​	Import .aep
+选择要导入的 Composition​	Select a Composition to Import
+发送邮件	Send Email
+如果 .aep 导入有误，可以把 .aep 文件发送给我们，帮助我们改进。​	If the .aep import is incorrect, send us the .aep file to help us improve.
+正在准备项目​	Preparing Project
+无可预览内容​	Nothing to Preview
+渲染性能统计​	Render Performance Statistics
+暂无统计​	No Statistics Yet
+节点	Nodes
+合计	Total
+点击 Capture 渲染当前帧并列出节点统计	Tap Capture to render the current frame and list node statistics.
+重命名图层​	Rename Layer
+时间设置​	Time Settings
+拉伸因数​	Stretch Factor
+新时长​	New Duration
+保持位置​	Maintain Position
+启用时间重映射​	Enable Time Remapping
+排版​	Layout
+合成设置​	Composition Settings
+重命名​	Rename
+合成时间​	Composition Time
+跟随内容​	Fit to Content
+固定时长​	Fixed Duration
+时间​	Time
+摄像机设置​	Camera Settings
+类型​	Type
+双节点	Two-Node
+单节点	One-Node
+视角​	Field of View
+基于当前视图创建摄像机​	Create Camera from Current View
+新建灯光​	Create Light
+灯光类型​	Light Type
+平行光	Directional Light
+聚光灯	Spot Light
+点光源	Point Light
+环境光	Ambient Light
+颜色​	Color
+强度​	Intensity
+投射阴影	Cast Shadows
+编辑渐变​	Edit Gradient
+色板​	Palette
+活动相机	Active Camera
+导出分辨率​	Export Resolution
+导出帧率​	Export Frame Rate
+质量​	Quality
+正在导出...​	Exporting...
+准备中...​	Preparing...
+场景分割​	Scene Detection
+视频图层:​	Video Layer:
+阈值​	Threshold
+开始分割	Start Detection
+游标不在两个关键帧之间	The playhead is not between two keyframes
+变换	Transform
+效果	Effects
+锚点​	Anchor Point
+位置​	Position
+缩放​	Scale
+旋转​	Rotation
+不透明度​	Opacity
+深度发光	Deep Glow
+添加效果	Add Effect
+添加效果​	Add Effect
+模糊​	Blur
+光效​	Light
+扭曲​	Distort
+风格化​	Stylize
+生成​	Generate
+纹理​	Texture
+通道​	Channel
+过渡​	Transition
+控制​	Controls
+模糊	Blur
+颜色	Color
+光效	Light
+扭曲	Distort
+风格化	Stylize
+生成	Generate
+纹理	Texture
+通道	Channel
+过渡	Transition
+时间	Time
+控制	Controls
+变形运动模糊	Warp Motion Blur
+散景	Bokeh
+摄像机镜头模糊	Camera Lens Blur
+复合模糊	Compound Blur
+交叉模糊	Cross Blur
+方向模糊	Directional Blur
+方向模糊2	Directional Blur 2
+快速方框模糊	Fast Box Blur
+高斯模糊	Gaussian Blur
+镜头模糊	Lens Blur
+径向模糊2	Radial Blur 2
+径向快速模糊	Radial Fast Blur
+锐化	Sharpen
+锐化2	Sharpen 2
+USM 锐化	Unsharp Mask
+矢量模糊	Vector Blur
+调色工具箱	Color Tools
+黑白	Black & White
+亮度与对比度	Brightness & Contrast
+彩色光晕	Color Glow
+曲线	Curves
+曝光	Exposure
+色相/饱和度	Hue/Saturation
+色相/饱和度2	Hue/Saturation 2
+色阶	Levels
+伪彩色	Colorama
+色调	Tint
+三色调	Tritone
+边缘射线	CC Light Rays
+星光2	Starlight 2
+辉光	Glow
+发光3	Glow 3
+光线	Light Rays
+扫光	Light Sweep
+镜头光晕	Lens Flare
+射线	Rays
+圆柱体	Cylinder
+置换贴图	Displacement Map
+RGB 扭曲	RGB Distortion
+热浪	Heatwave
+透镜	Lens
+网格变形	Mesh Warp
+镜像	Mirror
+偏移	Offset
+光学补偿	Optics Compensation
+翻页	Page Turn
+极坐标	Polar Coordinates
+木偶	Puppet
+斜切	Shear
+涂抹	Smear
+湍流置换	Turbulent Displace
+旋转扭曲	Twirl
+弯曲	Bend
+色度扭曲	Chromatic Distortion
+水洼扭曲	Puddle Distortion
+波浪扭曲	Wave Warp
+波形弯曲	Wave Bend
+斜面 Alpha	Bevel Alpha
+团块化	Blob
+卡通	Cartoon
+投影	Drop Shadow
+投影2	Drop Shadow 2
+投影3	Drop Shadow 3
+光泽浮雕	Glossy Emboss
+查找边缘	Find Edges
+查找边缘2	Find Edges 2
+玻璃	Glass
+扩展边界	Grow Bounds
+半色调	Halftone
+半色调2	Halftone 2
+图层样式	Layer Styles
+LED 阵列	LED Array
+马赛克	Mosaic
+动态拼贴	Motion Tile
+像素排序	Pixel Sort
+塑料	Plastic
+重复拼贴	RepeTile
+粗糙边缘	Roughen Edges
+阈值	Threshold
+暗角2	Vignette 2
+四色渐变	Four-Color Gradient
+音频频谱	Audio Spectrum
+音频波形	Audio Waveform
+球类运动	Ball Action
+棋盘	Checkerboard
+填充	Fill
+渐变	Gradient
+渐变斜面	Gradient Bevel
+网格	Grid
+网格2	Grid 2
+数字	Numbers
+粒子系统	Particle Systems
+涂写	Scribble
+碎片	Shatter
+描边	Stroke
+维加斯	Vegas
+胶片燃烧	Film Burn
+闪烁	Flicker
+分形杂色	Fractal Noise
+静态颗粒	Static Noise
+扫描线	Scan Lines
+纹理单元格	Cell Pattern
+纹理流动	Texture Flow
+纹理循环	Texture Loop
+纹理等离子	Texture Plasma
+湍流杂色	Turbulent Noise
+智能抠图	AI Roto
+复合操作	Compound Arithmetic
+反转	Invert
+线性颜色键	Linear Color Key
+线性颜色键2	Linear Color Key 2
+亮度键	Luma Key
+遮罩阻塞	Matte Choker
+最小值/最大值	Minimax
+绘画	Paint
+设置通道	Set Channels
+设置遮罩	Set Matte
+转换通道	Shift Channels
+简单阻塞	Simple Choker
+纯色合成	Solid Composite
+双向键控	Two-Way Keying
+卡片擦除	Card Wipe
+交叉毛刺	Cross Glitch
+渐变擦除	Gradient Wipe
+锯齿	Venetian Blinds
+线性擦除	Linear Wipe
+径向擦除	Radial Wipe
+水波纹	Ripple
+水波纹2	Ripple 2
+缩放擦除	Scale Wipe
+快速摇移	Fast Pan
+扭转	Twist
+百叶窗	Blinds
+圆形擦除	Iris Wipe
+等离子擦除	Plasma Wipe
+环形擦除	Radial Wipe
+条纹擦除	Strip Wipe
+楔形擦除	Wedge Wipe
+回声	Echo
+光流补帧	Optical Flow
+运动模糊2	Motion Blur 2
+抽帧	Posterize Time
+时间置换	Time Displacement
+时间切片	Time Slice
+时间RGB偏移	Time RGB Offset
+宽泛时间	Wide Time
+抖动	Jitter
+3D点控制	3D Point Control
+角度控制	Angle Control
+复选框控制	Checkbox Control
+色彩控制	Color Control
+点控制	Point Control
+滑块控制	Slider Control
+黑​	Black
+新建图层​	Create Layer
+从相册选取	Choose from Photos
+从文件选取	Choose from Files
+创建图层	Create Layer
+替换素材	Replace Footage
+重命名	Rename
+添加媒体​	Add Media
+文字	Text
+形状	Shape
+纯色	Solid
+空对象	Null Object
+调整图层	Adjustment Layer
+摄像机	Camera
+灯光	Light
+预设	Presets
+预设​	Presets
+管理	Manage
+导出	Export
+导入	Import
+分组	Group
+取消分组	Ungroup
+字符	Character
+字体​	Font
+字体样式​	Font Style
+填充颜色​	Fill Color
+描边颜色​	Stroke Color
+字体大小​	Font Size
+描边宽度​	Stroke Width
+排版	Layout
+动画	Animation
+文本​	Text
+源文本​	Source Text
+路径选项​	Path Options
+更多选项​	More Options
+打开蒙版	Open Mask
+路径​	Path
+表达式	Expression
+重置	Reset
+锚点分组​	Anchor Grouping
+分组对齐​	Group Alignment
+正常	Normal
+字符间混合​	Inter-character Blending
+曲线编辑	Curve Editor
+删除图层	Delete Layer
+复制图层	Duplicate Layer
+时间设置	Time Settings
+创建路径	Create Path
+图层选项	Layer Options
+其它	Other
+图层设置​	Layer Settings
+创建路径​	Create Path
+图层选项​	Layer Options
+开	On
+运动模糊设置	Motion Blur Settings
+溶解	Dissolve
+动态溶解	Dancing Dissolve
+变暗	Darken
+正片叠底	Multiply
+颜色加深	Color Burn
+经典颜色加深	Classic Color Burn
+线性加深	Linear Burn
+相加	Add
+变亮	Lighten
+滤色	Screen
+颜色减淡	Color Dodge
+经典颜色减淡	Classic Color Dodge
+线性减淡	Linear Dodge
+叠加	Overlay
+柔光	Soft Light
+强光	Hard Light
+线性光	Linear Light
+亮光	Vivid Light
+点光	Pin Light
+实色混合	Hard Mix
+差值	Difference
+经典差值	Classic Difference
+排除	Exclusion
+减去	Subtract
+划分	Divide
+色相	Hue
+饱和度	Saturation
+明度	Luminosity
+模板 Alpha	Alpha Matte
+模板亮度	Luma Matte
+轮廓 Alpha	Alpha Inverted Matte
+轮廓亮度	Luma Inverted Matte
+Alpha 添加	Alpha Add
+发光预乘	Glow Pre-multiply
+无	None
+粘贴路径	Paste Path
+新项目10	New Project 10
+新项目92	New Project 92
+选择	Select
+排序	Sort
+上传到云端	Upload to Cloud
+分享项目	Share Project
+导出视频	Export Video
+复制项目	Duplicate Project
+删除项目	Delete Project
+✓  修改时间	✓  Modified Date
+    名字	    Name
+排序​	Sort​
+导出 .nmp 文件	Export .nmp File
+分享项目​	Share Project​
+新项目	New Project
+内存  RAM 0 B (峰值 0 B)    VRAM 59.9 MB  (纹理 16.1 MB / 缓冲 5.7 MB)​	Memory  RAM 0 B (Peak 0 B)    VRAM 59.9 MB (Textures 16.1 MB / Buffers 5.7 MB)​
+效果 GPU 0 B (空闲缓冲 0 B / 引用中 0 B)    CPU 工作池 0 B (空闲 0 B)​	Effects GPU 0 B (Idle Buffers 0 B / Referenced 0 B)    CPU Worker Pool 0 B (Idle 0 B)​
+缓存  帧缓存 0 B (0 帧 / 0 视图)    嵌套合成 0 B (0 条)​	Cache  Frame Cache 0 B (0 Frames / 0 Views)    Nested Compositions 0 B (0 Entries)​
+缓存  帧缓存 1.4 KB (0 帧 / 0 视图)    嵌套合成 0 B (0 条)​	Cache  Frame Cache 1.4 KB (0 Frames / 0 Views)    Nested Compositions 0 B (0 Entries)​
+100% 1080x1250（会员）	100% 1080x1250 (Premium)
+75% 810x936（会员）	75% 810x936 (Premium)
+合成管理	Composition Manager
+素材管理	Asset Manager
+暂无素材​	No Assets Yet​
+预览分辨率​	Preview Resolution​
+源	Source
+方向​	Direction​
+X 旋转​	X Rotation​
+Y 旋转​	Y Rotation​
+Z 旋转​	Z Rotation​
+材质选项​	Material Options​
+关	Off
+投射阴影​	Cast Shadows​
+透光率​	Transmittance​
+接受阴影​	Receive Shadows​
+接受灯光​	Receive Lights​
+环境​	Ambient
+漫反射​	Diffuse
+镜面反射强度​	Specular Intensity​
+镜面反射光泽​	Specular Glossiness​
+金属​	Metallic
+图层遮罩​	Layer Mask
+阴影颜色​	Shadow Color
+阴影不透明度​	Shadow Opacity
+阴影模糊​	Shadow Blur
+X 偏移​	X Offset
+Y 偏移​	Y Offset
+前景不透明度​	Foreground Opacity
+预乘合成​	Premultiplied Composite
+半径​	Radius
+曝光​	Exposure
+输入​	Input
+样式​	Style
+去除预乘​	Unpremultiply
+阈值平滑​	Threshold Smoothing
+长宽比​	Aspect Ratio
+色差​	Chromatic Aberration
+着色​	Shading
+启用角度​	Enable Angle
+启用​	Enabled
+全部	All
+渲染​	Render​
+形状​	Shape​
+力 1​	Force 1​
+力 2​	Force 2​
+渐变​	Gradient​
+物理模拟​	Physics Simulation​
+摄影机位置	Camera Position
+摄影机系统​	Camera System​
+灯光​	Light​
+材质​	Material​
+砖块	Bricks
+图案​	Pattern​
+重复次数​	Repeat Count​
+原点​	Origin​
+挤出深度​	Extrusion Depth​
+深度​	Depth​
+破碎阈值​	Fracture Threshold​
+渐变图层​	Gradient Layer​
+反转渐变​	Invert Gradient​
+旋转速度​	Rotation Speed​
+自由​	Free​
+翻滚轴​	Tumble Axis​
+随机度​	Randomness​
+粘性​	Stiffness​
+质量变化​	Mass Variation​
+重力​	Gravity​
+重力方向​	Gravity Direction​
+图层	Layer
+正面模式​	Front Mode​
+正面图层​	Front Layer​
+侧面模式​	Side Mode​
+侧面图层​	Side Layer​
+背面模式​	Back Mode​
+背面图层​	Back Layer​
+XY 位置​	XY Position​
+Z 位置​	Z Position​
+焦距​	Focal Length​
+旋转 XYZ、位置	Rotation XYZ, Position
+变换顺序​	Transform Order​
+远距离光源	Distant Light Source
+灯光强度​	Light Intensity​
+灯光颜色​	Light Color​
+灯光深度​	Light Depth​
+环境光​	Ambient Light​
+镜面反射​	Specular Reflection​
+高光锐度​	Highlight Sharpness​
+拷贝所有效果	Copy All Effects
+粘贴所有效果	Paste All Effects
+打开合成选项	Open Composition Options
+碎片​	Shards​
+混合模式​	Blend Mode​
+源不透明度​	Source Opacity​
+着色模式​	Shading Mode​
+辉光​	Glow​
+无匹配项​	No Matching Items​
+变换并模糊	Transform & Blur
+模式​	Mode​
+中心​	Center​
+Z 距离​	Z Distance​
+位移 X​	Displacement X​
+位移 Y​	Displacement Y​
+快门时长​	Shutter Duration​
+快门偏移​	Shutter Offset​
+曝光偏向​	Exposure Bias​
+亮度​	Brightness​
+否​	No​
+循环 X​	Repeat X​
+循环 Y​	Repeat Y​
+裁剪输入​	Crop Input​
+裁剪左​	Crop Left​
+裁剪右​	Crop Right​
+裁剪上​	Crop Top​
+裁剪下​	Crop Bottom​
+变形运动模糊​	Warp Motion Blur​
+数量​	Amount​
+速度​	Speed​
+行为​	Behavior​
+滑动​	Slide​
+缓入​	Ease In​
+缓出​	Ease Out​
+边界​	Bounds​
+仅显示抖动​	Jitter Only​
+种子​	Seed​
+最小随机​	Minimum Randomness​
+模糊量​	Blur Amount​
+模糊抖动​	Blur Jitter​
+模糊色调​	Blur Tint​
+模糊保持​	Blur Hold​
+模糊保持锐度​	Blur Hold Sharpness​
+模糊增强​	Blur Enhancement​
+模糊不透明度​	Blur Opacity​
+模糊混合模式​	Blur Blend Mode​
+模糊比例​	Blur Scale​
+使用镜头模糊​	Use Lens Blur​
+模糊独立种子​	Independent Blur Seed​
+颜色数量​	Color Amount​
+颜色抖动​	Color Jitter​
+颜色随机​	Randomize Color​
+颜色独立种子​	Independent Color Seed​
+亮度数量​	Brightness Amount​
+亮度抖动​	Brightness Jitter​
+更亮	Brighter
+亮度行为​	Brightness Behavior​
+亮度独立种子​	Independent Brightness Seed​
+缩放数量​	Scale Amount​
+缩放抖动​	Scale Jitter​
+缩放原点​	Scale Origin​
+缩放原点随机​	Randomize Scale Origin​
+缩放运动模糊​	Scale Motion Blur​
+缩放独立种子​	Independent Scale Seed​
+滑动数量​	Slide Amount​
+滑动抖动​	Slide Jitter​
+滑动方向​	Slide Direction​
+滑动扩散​	Slide Spread​
+滑动趋势​	Slide Trend​
+滑动 RGB 分离​	Slide RGB Separation​
+滑动运动模糊​	Slide Motion Blur​
+滑动独立种子​	Independent Slide Seed​
+时间数量​	Time Amount​
+时间抖动​	Time Jitter​
+两者​	Both​
+时间方向​	Time Direction​
+时间独立种子​	Independent Time Seed​
+＋	＋
+动画制作工具 1​	Animator 1​
+范围选择器 1​	Range Selector 1​
+动画制作工具 2​	Animator 2​
+字符间距大小​	Character Spacing Size​
+动画制作工具 3​	Animator 3​
+创建形状路径	Create Shape Path
+创建蒙版路径	Create Mask Path
+运动模糊 (开)	Motion Blur (On)
+混合模式 (正常)	Blend Mode (Normal)
+保留底层透明度	Preserve Underlying Transparency
+轨道遮罩 (无)	Track Matte (None)
+父级链接 (无)	Parent Link (None)
+✓ 开	✓ On
+运动模糊 (开)​	Motion Blur (On)​
+✓ 正常	✓ Normal
+混合模式 (正常)​	Blend Mode (Normal)​
+轨道遮罩 (无)​	Track Matte (None)​
+✓ 无	✓ None
+父级链接 (无)​	Parent Link (None)​
+添加至预设	Add to Presets
+截图并保存	Capture Screenshot and Save
+其它​	Other​
+起始​	Start​
+结束​	End​
+偏移​	Offset​
+高级​	Advanced​
+百分比	Percentage
+单位​	Units​
+依据​	Based On​
+向下渐变	Gradient Down
+合成设置	Composition Settings
+删除合成	Delete Composition
+摄影机位置​	Camera Position
+自由	Free
+否	No
+两者	Both
+平滑度​	Smoothness
+缓和度高​	Ease High
+缓和度低​	Ease Low
+随机排序​	Randomize Order
+内容	Contents
+内容​	Contents
+在视图上拖拽可创建形状​	Drag in the view to create a shape
+宽度​	Width
+高度​	Height
+▼  灯光	▼  Light
+变换​	Transform
+灯光选项​	Light Options
+▶  灯光	▶  Light
+兴趣点​	Point of Interest
+锥角​	Cone Angle
+锥形羽化​	Cone Feather
+衰减​	Falloff
+阴影暗度​	Shadow Darkness
+阴影扩散​	Shadow Diffusion
+自定义	Custom
+确认删除​	Confirm Delete
+确定删除合成「Text 1」及其所有实例？此操作可撤销。​	Delete composition “Text 1” and all its instances? This action can be undone.
+新建​	New
+选择 .aep 文件：只导入工程，素材显示为缺失，之后可以替换。​	Choose an .aep file: only the project will be imported. Footage will be marked missing and can be replaced later.
+选择 .zip 压缩包：.aep 和素材（Footage）打包在一起，导入时自动匹配素材。​	Choose a .zip archive: the .aep project and its footage are packaged together and matched automatically during import.
+正在导入 .aep…​	Importing .aep…
+Comp 1  ·  当前\n1080×1080 · 60 fps · 25.55s	Comp 1  ·  Current\n1080×1080 · 60 fps · 25.55s
+打开项目	Open Project
+提示​	Notice
+导入已完成，以下效果不受支持，已跳过：​	Import complete. The following unsupported effects were skipped:
+如果导入有误，可以把 .aep 文件发送到 contact@nodemotion.cn，帮助我们改进。​	If the import is incorrect, email the .aep file to contact@nodemotion.cn to help us improve.
+主通道	Main Channel
+伽马​	Gamma
+登录后可上传、同步并分享你的项目​	Sign in to upload, sync, and share your projects.
+手机号或邮箱	Phone Number or Email
+密码（至少 8 位）	Password (at least 8 characters)
+继续即表示同意《	By continuing, you agree to the 
+用户协议	Terms of Service
+》和《	 and the 
+隐私政策	Privacy Policy
+》	
+没有账号？注册	Don't have an account? Sign Up
+忘记密码？	Forgot Password?
+验证码服务暂不可用，请稍后再试。​	Verification code service is unavailable. Please try again later.
+手机号	Phone Number
+验证码	Verification Code
+发送验证码	Send Verification Code
+确认密码	Confirm Password
+昵称（可选）	Nickname (Optional)
+已有账号？登录	Already have an account? Sign In
+注册​	Sign Up
+版本	Version
+官网	Official Website
+App备案号	App Registration Number
+关于​	About
+✓  按时间	✓  By Time
+    按下载量	    By Downloads
+新项目11	New Project 11
+角度​	Angle
+稀疏​	Sparse
+扩散​	Spread
+模糊阈值​	Blur Threshold
+最大偏差​	Maximum Deviation
+避免裁切​	Avoid Cropping
+位移像素​	Displacement Pixels
+应用模式​	Apply Mode
+应用混合​	Apply Blend
+与原图混合​	Blend with Original
+新项目10​	New Project 10
+新项目92​	New Project 92
+导出视频​	Export Video
+登录​	Sign In
+开始导出​	Start Export
+内存  RAM 0 B (峰值 0 B)    VRAM 72.8 MB  (纹理 0 B / 缓冲 7.8 MB)​	Memory  RAM 0 B (Peak 0 B)    VRAM 72.8 MB (Textures 0 B / Buffers 7.8 MB)
+缓存  帧缓存 576 B (0 帧 / 0 视图)    嵌套合成 0 B (0 条)​	Cache  Frame Cache 576 B (0 Frames / 0 Views)    Nested Compositions 0 B (0 Entries)
+内存  RAM 0 B (峰值 0 B)    VRAM 73.6 MB  (纹理 0 B / 缓冲 7.7 MB)​	Memory  RAM 0 B (Peak 0 B)    VRAM 73.6 MB (Textures 0 B / Buffers 7.7 MB)
+缓存  帧缓存 3.1 MB (0 帧 / 0 视图)    嵌套合成 0 B (0 条)​	Cache  Frame Cache 3.1 MB (0 Frames / 0 Views)    Nested Compositions 0 B (0 Entries)
+内存  RAM 0 B (峰值 0 B)    VRAM 73.7 MB  (纹理 0 B / 缓冲 7.8 MB)​	Memory  RAM 0 B (Peak 0 B)    VRAM 73.7 MB (Textures 0 B / Buffers 7.8 MB)
