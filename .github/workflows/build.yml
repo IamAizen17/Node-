@@ -1,0 +1,24 @@
+name: Build dylib
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile
+        run: |
+          SDK=$(xcrun --sdk iphoneos --show-sdk-path)
+          xcrun clang++ -arch arm64 -isysroot "$SDK" -miphoneos-version-min=14.0 \
+            -std=c++17 -fobjc-arc -O2 -dynamiclib \
+            -framework Foundation -framework UIKit \
+            -install_name @rpath/NodeMotionText.dylib \
+            -o NodeMotionText.dylib NodeMotionText.mm
+          codesign -f -s - NodeMotionText.dylib
+          file NodeMotionText.dylib
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "build-${{ github.run_number }}" NodeMotionText.dylib --title "Build ${{ github.run_number }}" --notes "NodeMotionText.dylib"
