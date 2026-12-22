@@ -13,7 +13,7 @@ It is a community translation aid, not an official English release, and it does 
 NodeMotionText hooks a Godot text-rendering function inside the running Node Motion process. When the app submits text for shaping and drawing, the hook:
 
 1. Checks the string and identifies text containing CJK characters.
-2. Writes each unique matching string to `n.domotion_strings.txt` in the app's Documents directory (the actual filename is `nodemotion_strings.txt`).
+2. Writes each unique matching string to `nodemotion_strings.txt` in the app's Documents directory.
 3. If a translation dictionary is present, replaces matching Chinese text with the supplied English text before passing it back to Godot.
 4. Leaves strings without a matching translation unchanged.
 
